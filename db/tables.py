@@ -1,0 +1,1 @@
+GROCERIES = "groceries(brand, full_name, purchase_date, expiration_date, location)"
